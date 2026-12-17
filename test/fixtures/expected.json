@@ -1,0 +1,129 @@
+{
+ "rows": 1000,
+ "first": [
+  {
+   "id": 1,
+   "name": "alice",
+   "amount": null,
+   "qty": 0,
+   "active": false,
+   "created": 1704067200000,
+   "day": "2024-01-01",
+   "price": 0.0
+  },
+  {
+   "id": 98,
+   "name": "frank",
+   "amount": 376.728,
+   "qty": 12,
+   "active": true,
+   "created": 1704282540097,
+   "day": "2024-01-08",
+   "price": 679.97
+  },
+  {
+   "id": 195,
+   "name": "erin",
+   "amount": -22.469,
+   "qty": 7,
+   "active": true,
+   "created": 1704497880194,
+   "day": "2024-01-15",
+   "price": 1358.94
+  },
+  {
+   "id": 292,
+   "name": null,
+   "amount": 186.07,
+   "qty": 2,
+   "active": false,
+   "created": 1704713220291,
+   "day": "2024-01-22",
+   "price": 2037.91
+  },
+  {
+   "id": 389,
+   "name": "dave",
+   "amount": 475.411,
+   "qty": 14,
+   "active": true,
+   "created": 1704928560388,
+   "day": "2024-01-29",
+   "price": 2716.88
+  },
+  {
+   "id": 486,
+   "name": "carol",
+   "amount": 561.058,
+   "qty": 9,
+   "active": true,
+   "created": 1705143900485,
+   "day": "2024-02-05",
+   "price": 3395.85
+  },
+  {
+   "id": 583,
+   "name": "bob",
+   "amount": 802.82,
+   "qty": 4,
+   "active": false,
+   "created": 1705359240582,
+   "day": "2024-02-12",
+   "price": 4074.82
+  },
+  {
+   "id": 680,
+   "name": "alice",
+   "amount": 869.301,
+   "qty": 16,
+   "active": true,
+   "created": 1705574580679,
+   "day": "2024-02-19",
+   "price": 4753.79
+  },
+  {
+   "id": 777,
+   "name": "frank",
+   "amount": 420.976,
+   "qty": 11,
+   "active": true,
+   "created": 1705789920776,
+   "day": "2024-02-26",
+   "price": 5432.76
+  },
+  {
+   "id": 874,
+   "name": "erin",
+   "amount": 293.766,
+   "qty": 6,
+   "active": false,
+   "created": 1706005260873,
+   "day": "2024-03-04",
+   "price": 6111.73
+  },
+  {
+   "id": 971,
+   "name": null,
+   "amount": 610.636,
+   "qty": 1,
+   "active": true,
+   "created": 1706220600970,
+   "day": "2024-03-11",
+   "price": 6790.7
+  }
+ ],
+ "sampleIdx": [
+  0,
+  97,
+  194,
+  291,
+  388,
+  485,
+  582,
+  679,
+  776,
+  873,
+  970
+ ],
+ "int96_first_ms": 1704067200000
+}

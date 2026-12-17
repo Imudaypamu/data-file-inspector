@@ -1,0 +1,55 @@
+{
+  "name": "data-file-inspector",
+  "displayName": "Data File Inspector",
+  "description": "Open Parquet, CSV, TSV, JSON and JSON Lines files as interactive dashboards: data grid, column profiles, data quality checks, Parquet internals, plus PySpark schema and Athena DDL generation. Zero dependencies.",
+  "version": "1.0.0",
+  "publisher": "imudaypamu",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": { "color": "#008a17", "theme": "dark" },
+  "repository": { "type": "git", "url": "https://github.com/Imudaypamu/data-file-inspector.git" },
+  "bugs": { "url": "https://github.com/Imudaypamu/data-file-inspector/issues" },
+  "homepage": "https://github.com/Imudaypamu/data-file-inspector#readme",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Data Science", "Visualization", "Other"],
+  "keywords": ["parquet", "csv", "json", "jsonl", "data viewer", "data profiling", "pyspark", "athena", "data quality", "aws"],
+  "main": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "dataInspector.viewer",
+        "displayName": "Data File Inspector",
+        "selector": [{ "filenamePattern": "*.parquet" }, { "filenamePattern": "*.parq" }],
+        "priority": "default"
+      },
+      {
+        "viewType": "dataInspector.viewer",
+        "displayName": "Data File Inspector",
+        "selector": [{ "filenamePattern": "*.csv" }, { "filenamePattern": "*.tsv" }, { "filenamePattern": "*.jsonl" }, { "filenamePattern": "*.ndjson" }],
+        "priority": "option"
+      }
+    ],
+    "commands": [
+      { "command": "dataInspector.open", "title": "Open in Data Inspector", "category": "Data Inspector", "icon": "$(table)" },
+      { "command": "dataInspector.openSample", "title": "Open Sample Parquet File", "category": "Data Inspector" }
+    ],
+    "menus": {
+      "explorer/context": [
+        { "command": "dataInspector.open", "when": "resourceExtname =~ /^\\.(parquet|parq|csv|tsv|json|jsonl|ndjson)$/", "group": "navigation@9" }
+      ],
+      "editor/title": [
+        { "command": "dataInspector.open", "when": "resourceExtname =~ /^\\.(csv|tsv|json|jsonl|ndjson)$/", "group": "navigation" }
+      ]
+    },
+    "configuration": {
+      "title": "Data File Inspector",
+      "properties": {
+        "dataInspector.maxRows": { "type": "number", "default": 20000, "description": "Maximum rows loaded and profiled per file." },
+        "dataInspector.gridRows": { "type": "number", "default": 5000, "description": "Maximum rows sent to the data grid." },
+        "dataInspector.maxFileSizeMB": { "type": "number", "default": 512, "description": "Largest CSV/JSON file to read (Parquet reads only the bytes it needs)." }
+      }
+    }
+  },
+  "scripts": { "test": "node test/run.js", "package": "npx @vscode/vsce package" }
+}

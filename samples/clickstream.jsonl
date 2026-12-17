@@ -1,0 +1,8 @@
+{"event_id":"e-1001","user":{"id":42,"tier":"gold"},"event":"page_view","page":"/home","ts":"2024-06-01T10:00:01Z","duration_ms":1200,"device":{"os":"iOS","app_version":"5.2.1"}}
+{"event_id":"e-1002","user":{"id":42,"tier":"gold"},"event":"click","page":"/home","ts":"2024-06-01T10:00:05Z","duration_ms":null,"device":{"os":"iOS","app_version":"5.2.1"},"element":"buy-now"}
+{"event_id":"e-1003","user":{"id":7,"tier":"silver"},"event":"page_view","page":"/product/123","ts":"2024-06-01T10:01:11Z","duration_ms":5400,"device":{"os":"Android","app_version":"5.1.0"}}
+{"event_id":"e-1004","user":{"id":7,"tier":"silver"},"event":"add_to_cart","page":"/product/123","ts":"2024-06-01T10:01:40Z","duration_ms":300,"device":{"os":"Android","app_version":"5.1.0"},"items":[{"sku":"A-1","qty":2}]}
+{"event_id":"e-1005","user":{"id":99,"tier":"bronze"},"event":"page_view","page":"/search","ts":"2024-06-01T10:02:00Z","duration_ms":800,"device":{"os":"Web","app_version":null}}
+{"event_id":"e-1006","user":{"id":99,"tier":"bronze"},"event":"search","page":"/search","ts":"2024-06-01T10:02:09Z","duration_ms":150,"device":{"os":"Web","app_version":null},"query":"running shoes"}
+{"event_id":"e-1007","user":{"id":42,"tier":"gold"},"event":"purchase","page":"/checkout","ts":"2024-06-01T10:05:42Z","duration_ms":2100,"device":{"os":"iOS","app_version":"5.2.1"},"order_total":129.99}
+{"event_id":"e-1008","user":{"id":13,"tier":"gold"},"event":"page_view","page":"/home","ts":"2024-06-01T10:06:00Z","duration_ms":950,"device":{"os":"Android","app_version":"5.2.1"}}

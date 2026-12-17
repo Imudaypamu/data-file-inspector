@@ -1,0 +1,9 @@
+.git/**
+.github/**
+.vscode/**
+test/**
+**/*.vsix
+**/.DS_Store
+.gitignore
+.gitattributes
+CONTRIBUTING.md

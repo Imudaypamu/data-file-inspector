@@ -1,0 +1,17 @@
+customer_id,name,email,country,segment,signup_date,lifetime_value,is_active
+1,Aarav Sharma,aarav.sharma@example.com,India,Enterprise,2022-03-14,15420.50,true
+2,Olivia Smith,olivia.smith@example.com,United States,SMB,2021-11-02,2310.00,true
+3,Lucas Müller,lucas.mueller@example.com,Germany,Mid-Market,2023-01-20,7890.25,true
+4,Sofia Rossi,,Italy,SMB,2023-06-11,980.00,false
+5,Yuki Tanaka,yuki.tanaka@example.com,Japan,Enterprise,2020-08-30,28750.75,true
+6,Liam Johnson,liam.johnson@example.com,united states,SMB,2022-09-09,1520.00,true
+7,Emma Brown,emma.brown@example.com,United Kingdom,Mid-Market,2021-04-17,6400.10,true
+8,Noah Wilson,noah.wilson@example.com,Canada,SMB,,450.00,false
+9,"Garcia, Mateo",mateo.garcia@example.com,Spain,Enterprise,2019-12-01,41200.00,true
+10,Ananya Iyer,ananya.iyer@example.com,India,Mid-Market,2023-02-28,5200.00,true
+11,Chen Wei,chen.wei@example.com,China,Enterprise,2020-05-05,33010.40,true
+12,Isabella Martin,isabella.martin@example.com,France,SMB,2024-01-15,300.00,true
+13,Ethan Davis,ethan.davis@example.com,United States ,SMB,2022-07-22,1875.60,false
+14,Mia Anderson,mia.anderson@example.com,Australia,Mid-Market,2021-10-10,8800.00,true
+15,Arjun Reddy,arjun.reddy@example.com,India,SMB,2023-09-03,640.00,true
+16,Olivia Smith,olivia.smith@example.com,United States,SMB,2021-11-02,2310.00,true
